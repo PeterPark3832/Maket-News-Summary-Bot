@@ -1,28 +1,17 @@
-# 환경변수 (API 키 포함 - 절대 커밋 금지)
+# 키가 들어 있는 파일. 절대 올리지 않는다
 .env
+.env.tmp
 
-# 런타임 데이터 파일
+# 실행하면서 생기는 파일
+state/
+*.log
+__pycache__/
+*.py[cod]
+
+# 예전 버전이 남긴 기록
 .last_briefing.json
 .run_history.json
 .feed_health.json
 
-# Python
-__pycache__/
-*.py[cod]
-*.pyo
-*.egg-info/
-dist/
-build/
-.eggs/
-
-# 가상환경
-venv/
-.venv/
-env/
-
-# 로그
-*.log
-
-# OS
 .DS_Store
 Thumbs.db
